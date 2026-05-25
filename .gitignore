@@ -1,0 +1,32 @@
+# Sensitive config files (contain API keys, tokens, secrets)
+openclaw.json
+openclaw.json.bak
+openclaw.json.bak.*
+openclaw.json.last-good
+openclaw.json.pre-update
+
+# Runtime state (devices, sessions, identity)
+agents/
+completions/
+devices/
+exec-approvals.json
+feishu/
+flows/
+identity/
+logs/
+memory/
+npm/
+plugin-skills/
+plugins/
+tasks/
+update-check.json
+
+# Claude internal
+.claude/
+
+# Skills (loaded by openclaw)
+skills/
+
+# Workspace runtime files
+workspace/feishu-events.log
+workspace/feishu-events.ndjson
